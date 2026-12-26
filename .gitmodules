@@ -6,3 +6,6 @@
 	path = AAbAtlas
 	url = https://github.com/ahcm088/antibodyome-atlas
 	subdir = r-package
+[submodule "antibodyome"]
+	path = antibodyome
+	url = https://github.com/ahcm088/antibodyome
